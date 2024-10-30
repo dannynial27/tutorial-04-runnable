@@ -40,6 +40,6 @@ Thread-1: 6
 Thread-1: 8
 ```
 
-## Your Output/Resul
+## Your Output/Result
 ![Screenshot 2024-10-30 150331](https://github.com/user-attachments/assets/85943cf7-ca44-4136-b981-8982f05228ab)
 
